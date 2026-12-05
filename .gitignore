@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.venv312/
+data/
+logs/
+cloud_run_log.txt
+.streamlit/secrets.toml
+.env.*
